@@ -13,16 +13,17 @@
 
 ## Установка
 
-<!-- Опишите установку: клонирование, зависимости, переменные окружения -->
-
 ```bash
 git clone https://github.com/nailyina/frontend-project-44.git
 cd frontend-project-44
+
+npm link
+brain-even
 ```
 
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+https://asciinema.org/connect/7bc2713b-a875-488e-88a3-1284b133c01e
 
 ---
 
