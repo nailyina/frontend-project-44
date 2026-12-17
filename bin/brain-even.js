@@ -1,4 +1,6 @@
 #!/usr/bin/env node
-import evenGame from "../src/evenGame.js";
+import EvenGame from "../src/games/evenGame.js";
+import startRound from "../src/index.js";
 
-evenGame();
+const evenGame = new EvenGame();
+startRound(evenGame);
