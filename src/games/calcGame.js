@@ -1,9 +1,9 @@
 import readlineSync from "readline-sync";
+import { normalizeNumberAnswer, generateRandomNumber } from "../utils/utils.js";
 
+const operators = ["+", "-", "*"];
 export default class CalcGame {
-    operators = ["+", "-", "*"];
-
-    checkAnswer = (answer, firstRandomNumber, secondRandomNumber, randomOperator) => {
+    checkAnswer(answer, firstRandomNumber, secondRandomNumber, randomOperator) {
         let correctAnswer;
 
         switch (randomOperator) {
@@ -17,20 +17,21 @@ export default class CalcGame {
                 correctAnswer = firstRandomNumber * secondRandomNumber;
                 break;
         }
-        const normalizedAnswer = Number(answer.trim());
+
+        const normalizedAnswer = normalizeNumberAnswer(answer);
         if (normalizedAnswer === correctAnswer) return { isCorrect: true, correctAnswer };
 
         return { isCorrect: false, correctAnswer };
-    };
+    }
 
     showRules() {
         console.log("What is the result of the expression?");
     }
 
     askQuestion() {
-        const firstRandomNumber = Math.floor(Math.random() * 10);
-        const secondRandomNumber = Math.floor(Math.random() * 10);
-        const randomOperator = this.operators[Math.floor(Math.random() * this.operators.length)];
+        const firstRandomNumber = generateRandomNumber();
+        const secondRandomNumber = generateRandomNumber();
+        const randomOperator = operators[generateRandomNumber(0, operators.length - 1)];
 
         const answer = readlineSync.question(
             `Question: ${firstRandomNumber} ${randomOperator} ${secondRandomNumber}\nYour answer: `,
