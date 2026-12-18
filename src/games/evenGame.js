@@ -1,10 +1,10 @@
 import readlineSync from "readline-sync";
-import { generateRandomNumber } from "../utils/utils.js";
+import { normalizeStringAnswer, generateRandomNumber } from "../utils/utils.js";
 
 export default class EvenGame {
     checkAnswer(answer, number) {
         const correctAnswer = number % 2 === 0 ? "yes" : "no";
-        const normalizedAnswer = answer.trim().toLowerCase();
+        const normalizedAnswer = normalizeStringAnswer(answer);
 
         if (normalizedAnswer === correctAnswer) return { isCorrect: true, correctAnswer };
 

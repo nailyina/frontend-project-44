@@ -2,8 +2,6 @@
 
 [![hexlet-check](https://github.com/nailyina/frontend-project-44/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/nailyina/frontend-project-44/actions)
 
-Погрузитесь в непростую экосистему JavaScript, научитесь настраивать рабочее окружение. Подружитесь с линтером (анализатором качества кода) и менеджером зависимостей npm. Поймёте, чем git отличается от GitHub, поработаете с внешними репозиториями. Получите опыт построения архитектуры полноценного приложения и написания чистого кода.
-
 Учебный проект Хекслета: https://ru.hexlet.io/programs/frontend
 
 
@@ -18,10 +16,20 @@ git clone https://github.com/nailyina/frontend-project-44.git
 cd frontend-project-44
 
 npm link
-brain-even
 ```
 
+
 ## Использование
+
+Доступны следующие игры:
+
+```bash
+brain even // Проверка на чётность
+brain calc // Калькулятор
+brain gcd // Поиск НОД
+brain progression // Поиск пропущенного числа в прогрессии
+brain prime // Проверка на простое число
+```
 
 https://asciinema.org/connect/7bc2713b-a875-488e-88a3-1284b133c01e
 
